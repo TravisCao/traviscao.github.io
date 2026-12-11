@@ -1,6 +1,32 @@
 {
   "publications": [
     {
+      "title": "Quantum Privacy-Preserving Multi-Agent Deep Reinforcement Learning for Local Volt/Var Control",
+      "authors": [
+        "Q. Liu",
+        "C. Zhao",
+        "Y. Cao",
+        "T. Li",
+        "Y. Chen"
+      ],
+      "venue": "IEEE Transactions on Smart Grid, 2026",
+      "award": "",
+      "links": {
+        "link": "https://doi.org/10.1109/TSG.2026.3734069"
+      },
+      "selected": 1
+    },
+    {
+      "title": "Explainable Probabilistic Optimal Power Flow via Fourier-Based Quantum AI",
+      "authors": [
+        "Y. Cao",
+        "Y. Chen"
+      ],
+      "venue": "The 10th IEEE Conference on Energy Internet and Energy System Integration (EI2), 2026",
+      "award": "",
+      "selected": 0
+    },
+    {
       "title": "A Differentially Private Energy Trading Mechanism Approaching Social Optimum",
       "authors": [
         "Y. Cao",
@@ -94,7 +120,7 @@
         "Y. Cao",
         "Y. Chen"
       ],
-      "venue": "Under review at IEEE Power Engineering Letters, 2026",
+      "venue": "Working paper, 2026",
       "selected": 1,
       "award": "",
       "thumbnail": "images/thumbs/qrbm-unit-commitment.png"
