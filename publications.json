@@ -213,7 +213,8 @@
       "links": {
         "link": "https://arxiv.org/abs/2407.05365"
       },
-      "selected": 0
+      "selected": 0,
+      "thumbnail": "images/thumbs/elecbench.png"
     },
     {
       "title": "Privacy-Preserving Bi-Level Optimization of Internet Data Centers for Electricity-Carbon Collaborative Demand Response",
